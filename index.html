@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PrintForge 3D Studio</title>
+    <meta
+      name="description"
+      content="A stylish 3D printing web application concept built with HTML, CSS, and JavaScript."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Sora:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#home">
+          <span class="brand-mark"></span>
+          <span class="brand-text">PrintForge</span>
+        </a>
+
+        <nav class="nav">
+          <a href="#features">Features</a>
+          <a href="#materials">Materials</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <button class="ghost-button">Start Print</button>
+      </header>
+
+      <main>
+        <section class="hero" id="home">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Precision Fabrication Platform</p>
+            <h1>Design, preview, and launch stunning 3D prints in one flow.</h1>
+            <p class="hero-text">
+              An immersive web experience for makers, studios, and product teams
+              who want faster prototyping, cleaner previews, and a premium
+              printing dashboard.
+            </p>
+
+            <div class="hero-actions">
+              <button class="primary-button">Upload Model</button>
+              <button class="secondary-button">Explore Materials</button>
+            </div>
+
+            <div class="hero-stats">
+              <article>
+                <strong>280+</strong>
+                <span>Active print jobs</span>
+              </article>
+              <article>
+                <strong>42m</strong>
+                <span>Average setup time</span>
+              </article>
+              <article>
+                <strong>99.1%</strong>
+                <span>Layer accuracy</span>
+              </article>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal">
+            <div class="orb orb-one"></div>
+            <div class="orb orb-two"></div>
+
+            <div class="printer-scene">
+              <div class="printer-card">
+                <div class="printer-top">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+
+                <div class="printer-body">
+                  <div class="printer-frame">
+                    <div class="rail"></div>
+                    <div class="print-head">
+                      <span class="nozzle-glow"></span>
+                    </div>
+                    <div class="build-plate">
+                      <div class="printed-model">
+                        <div class="model-core"></div>
+                        <div class="model-ring"></div>
+                      </div>
+                    </div>
+                    <div class="laser-grid"></div>
+                  </div>
+
+                  <aside class="printer-panel">
+                    <p>Live Print</p>
+                    <strong>Prototype Shell</strong>
+                    <div class="meter">
+                      <span class="meter-bar"></span>
+                    </div>
+                    <ul>
+                      <li><span>Layer</span><strong>124 / 188</strong></li>
+                      <li><span>Material</span><strong>Nylon CF</strong></li>
+                      <li><span>Finish</span><strong>Ultra Smooth</strong></li>
+                    </ul>
+                  </aside>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="features section-block" id="features">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Platform Advantages</p>
+            <h2>Everything needed to turn a concept into a physical product.</h2>
+          </div>
+
+          <div class="feature-grid">
+            <article class="feature-card reveal">
+              <span class="feature-index">01</span>
+              <h3>Interactive Model Preview</h3>
+              <p>
+                Showcase uploaded assets with depth, focus lighting, and a clean
+                production-ready presentation.
+              </p>
+            </article>
+
+            <article class="feature-card reveal">
+              <span class="feature-index">02</span>
+              <h3>Smart Material Routing</h3>
+              <p>
+                Match engineering plastics, resins, and decorative finishes to
+                the right print profile instantly.
+              </p>
+            </article>
+
+            <article class="feature-card reveal">
+              <span class="feature-index">03</span>
+              <h3>Motion-Driven Dashboard</h3>
+              <p>
+                Progress meters, hover effects, and layered animation keep the
+                product feeling alive from the first screen.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="materials section-block" id="materials">
+          <div class="material-layout">
+            <div class="material-copy reveal">
+              <p class="eyebrow">Material Library</p>
+              <h2>Choose finishes for prototypes, retail displays, or final parts.</h2>
+              <p>
+                Browse premium polymers and industrial blends with clear strength,
+                detail, and flexibility indicators for quick decision-making.
+              </p>
+            </div>
+
+            <div class="material-cards">
+              <article class="material-card reveal active" tabindex="0">
+                <h3>Carbon Nylon</h3>
+                <p>Rigid, lightweight, and ideal for structural parts.</p>
+                <span>Best for engineering mockups</span>
+              </article>
+              <article class="material-card reveal" tabindex="0">
+                <h3>High Detail Resin</h3>
+                <p>Sharp edges and luxury finish for premium display models.</p>
+                <span>Best for miniatures and product shells</span>
+              </article>
+              <article class="material-card reveal" tabindex="0">
+                <h3>Flexible TPU</h3>
+                <p>Durable elasticity for wearables, grips, and protective parts.</p>
+                <span>Best for soft-touch components</span>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="pricing section-block" id="pricing">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Simple Pricing</p>
+            <h2>Scale from one concept print to a full production queue.</h2>
+          </div>
+
+          <div class="pricing-grid">
+            <article class="price-card reveal">
+              <h3>Starter</h3>
+              <strong>$19</strong>
+              <p>For students and personal makers testing new forms.</p>
+              <button>Choose Plan</button>
+            </article>
+            <article class="price-card featured reveal">
+              <div class="badge">Popular</div>
+              <h3>Studio</h3>
+              <strong>$49</strong>
+              <p>For teams running multiple prototypes with priority scheduling.</p>
+              <button>Choose Plan</button>
+            </article>
+            <article class="price-card reveal">
+              <h3>Factory</h3>
+              <strong>$99</strong>
+              <p>For production workflows needing automation and print batching.</p>
+              <button>Choose Plan</button>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer reveal" id="contact">
+        <div>
+          <p class="eyebrow">PrintForge</p>
+          <h2>Build bold ideas layer by layer.</h2>
+        </div>
+        <button class="primary-button">Book a Demo</button>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
